@@ -20,12 +20,12 @@ Procedure:
    •	"The capital of France is ____."
   •	"In photosynthesis, plants absorb sunlight to produce ____."
 
-PROMPT ENGINEERING:
+###PROMPT ENGINEERING:
 Prompt Engineering is the process of designing clear and effective instructions (prompts) to obtain accurate and relevant responses from Artificial Intelligence tools.
 Different prompting techniques help users communicate with AI more effectively. They improve the quality, structure and relevance of AI-generated responses.
 In this experiment, four prompt engineering techniques are studied and implemented using an AI-powered customer support chatbot scenario.
 
-TYPES OF PROMPT ENGINEERING TECHNIQUES:
+###TYPES OF PROMPT ENGINEERING TECHNIQUES:
 
 STRAIGHTFORWARD PROMPTING:
 
