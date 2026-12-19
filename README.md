@@ -1,3 +1,4 @@
+<big>
 # Ex.No.3-Scenario-Based Report Development Utilizing Diverse Prompting Techniques for the  following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.
 
 DATE:04/12/2026
@@ -172,7 +173,7 @@ Result:
 The various types of Prompts are executed successfully with generated the report.
 
 
-
+</big>
 
 
 
